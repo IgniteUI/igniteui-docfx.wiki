@@ -54,11 +54,11 @@ this.treeGrid.showToolbar = true;
 this.hierarchicalGrid.showToolbar = true;
 ```
 
-You can include an .md file inside .md files using the 'include' statement:
+You can even include a whole .md file inside another one, using the 'include' statement:
 ```
 @@include('./externalCode.md')
 ```
-and you can even combine 'if' and 'include' statements:
+and even combine 'if' and 'include' statements:
 ```
 @@if (igComponentName == 'IgxTreeGrid') {
     @@include('./treeGridSpecificCodeSnippet.md')
