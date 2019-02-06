@@ -3,10 +3,10 @@ This document describes how to create a shared topic (template) which is used to
 The main idea is to have a single topic template for a feature supported by all grids.
 The build process will generate separate topics, for the feature in question, for each grid component.
 
-Currently there a separate sets of templates for each supported language. Here are the exact locations:
-- for English language: /en/components/grids_templates
-- for Japanese language: /jp/components/grids_templates
-- for Korean language: /kr/components/grids_templates
+Currently, there are separate sets of templates for each supported language. Here are the exact locations:
+- for English: /en/components/grids_templates
+- for Japanese: /jp/components/grids_templates
+- for Korean: /kr/components/grids_templates
 
 These sets of templates are used by the 'generate-grids-topics' gulp task during the build process. This task is producing folders with topics, based on the templates for each grid (IgxGrid, IgxTreeGrid and IgxHierarchicalGrid). Also there are sets of variables with their corresponding values passed as arguments to each grid build process and used to replace key parts of the shared topics. These variables and build path are all configured in the 'generate-grids-topics' gulp task.
 
