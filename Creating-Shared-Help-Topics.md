@@ -8,7 +8,7 @@ Currently, there are separate sets of templates for each supported language. Her
 - for Japanese: /jp/components/grids_templates
 - for Korean: /kr/components/grids_templates
 
-These sets of templates are used by the 'generate-grids-topics' gulp task during the build process. This task is producing folders with topics, based on the templates for each grid (IgxGrid, IgxTreeGrid and IgxHierarchicalGrid). Also there are sets of variables with their corresponding values passed as arguments to each grid build process and used to replace key parts of the shared topics. These variables and build path are all configured in the 'generate-grids-topics' gulp task.
+These sets of templates are used by the 'generate-grids-topics' gulp task during the build process. This task is producing folders with topics for each grid (IgxGrid, IgxTreeGrid and IgxHierarchicalGrid), based on the templates. There are, also, sets of variables with their corresponding values passed as arguments to each grid during build process and used to replace key parts of the shared topics. These variables and build path are all configured in the 'generate-grids-topics' gulp task.
 
 Here are some examples of the variables:
 
@@ -21,7 +21,7 @@ Here are some examples of the variables:
 
 > **Note:** Currently all topics for the three grids are generated from the templates with the exception of the main topics: **grid.md**, **treegrid.md** and **hierachicalgrid.md**.
 
-Based on the above example you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
+Based on the above example, you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
 
 ```typescript
 @@if (igComponentName == 'IgxGrid') {
