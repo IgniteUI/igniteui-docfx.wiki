@@ -24,13 +24,13 @@ Here are some examples of the variables:
 Based on the above example, you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
 
 ```typescript
-@@if (igComponentName == 'IgxGrid') {
+@@if (igComponentName === 'IgxGrid') {
 	This paragraph contains specific information regarding the IgxGridComponent.
 }
-@@if (igComponentName == 'IgxTreeGrid') {
+@@if (igComponentName === 'IgxTreeGrid') {
     This paragraph contains specific information regarding the IgxTreeGridComponent.
 }
-@@if (igComponentName == 'IgxHierarchicalGrid') {
+@@if (igComponentName === 'IgxHierarchicalGrid') {
     This paragraph contains specific information regarding the IgxHierarchicalGridComponent.
 }
 ```
@@ -60,7 +60,7 @@ You can even include a whole .md file inside another one, using the 'include' st
 ```
 and even combine 'if' and 'include' statements:
 ```
-@@if (igComponentName == 'IgxTreeGrid') {
+@@if (igComponentName === 'IgxTreeGrid') {
     @@include('./treeGridSpecificCodeSnippet.md')
 }
 ```
