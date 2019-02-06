@@ -1,4 +1,4 @@
-This document describe how to create a shared topic (template) which is used to produce separate topics for a particular feature for the IgxGrid, IgxTreeGrid and IgxHierarchicalGrid components.
+This document describes how to create a shared topic (template) which is used to produce separate topics for a particular feature for the IgxGrid, IgxTreeGrid and IgxHierarchicalGrid components.
 
 The main idea is to have a single topic template for a feature supported by all grids.
 The build process will generate separate topics, for the feature in question, for each grid component.
