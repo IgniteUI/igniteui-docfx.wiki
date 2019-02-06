@@ -19,7 +19,7 @@ Here are some examples of the variables:
 | igComponentDoc      | The component specific part of the doctype links | igxgridcomponent | igxtreegridcomponent | igxhierarchicalgridcomponent |
 | igComponentSelector | The component's selector value for a specific grid | igx-grid | igx-tree-grid | igx-hierarchical-grid |
 
-> **Note:** Currently all topics for the three grids are generated from the templates with the exception of the main topics: **grid.md**, **treegrid.md** and **hierachicalgrid.md**.
+> **Note:** Currently all topics for the three grids are generated from the templates with the exception of the main topics: **grid.md**, **tree_grid.md** and **hierachical_grid.md**.
 
 Based on the above example, you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
 
