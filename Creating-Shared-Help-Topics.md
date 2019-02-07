@@ -12,25 +12,27 @@ These sets of templates are used by the 'generate-grids-topics' gulp task during
 
 Here are some examples of the variables:
 
-| Variable Name       | Description | Grid | Tree Grid | Hierarchical Grid |
-| :-                  | :-          | :-   | :-        | :-                |
-| igPath              | The topics' output path for each grid | /grid | /treeGrid | /hierarchicalGrid |
-| igComponentName     | The grid component's name | IgxGrid | IgxTreeGrid | IgxHierarchicalGrid |
-| igComponentDoc      | The component specific part of the doctype links | igxgridcomponent | igxtreegridcomponent | igxhierarchicalgridcomponent |
-| igComponentSelector | The component's selector value for a specific grid | igx-grid | igx-tree-grid | igx-hierarchical-grid |
+| Variable Name | Description | Grid | Tree Grid | Hierarchical Grid |
+| :-            | :-          | :-   | :-        | :-                |
+| igPath        | The topics' output path for each grid | /grid | /treeGrid | /hierarchicalGrid |
+| igMainTopic   | Name of the grid overview topic | grid | tree_grid | hierarchical_grid |
+| igObjectRef   | Name of the instance used in code examples | grid | treeGrid | hierarchicalGrid |
+| igName        | The grid component's name | IgxGrid | IgxTreeGrid | IgxHierarchicalGrid |
+| igTypeDoc     | The component specific part of the doctype links | igxgridcomponent | igxtreegridcomponent | igxhierarchicalgridcomponent |
+| igSelector    | The component's selector value for a specific grid | igx-grid | igx-tree-grid | igx-hierarchical-grid |
 
 > **Note:** Currently all topics for the three grids are generated from the templates with the exception of the main topics: **grid.md**, **tree_grid.md** and **hierachical_grid.md**.
 
 Based on the above example, you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
 
 ```typescript
-@@if (igComponentName === 'IgxGrid') {
+@@if (igxName === 'IgxGrid') {
 	This paragraph contains specific information regarding the IgxGridComponent.
 }
-@@if (igComponentName === 'IgxTreeGrid') {
+@@if (igxName === 'IgxTreeGrid') {
     This paragraph contains specific information regarding the IgxTreeGridComponent.
 }
-@@if (igComponentName === 'IgxHierarchicalGrid') {
+@@if (igxName === 'IgxHierarchicalGrid') {
     This paragraph contains specific information regarding the IgxHierarchicalGridComponent.
 }
 ```
@@ -38,7 +40,7 @@ Based on the above example, you can 'flag' a specific paragraph or code snippet 
 Here is an example of a 'shared' code snippet:
 
 ```typescript
-this.@@igCompRef.showToolbar = true;
+this.@@igObjectRef.showToolbar = true;
 ```
 
 The above example will generate the following output for the three grids:
@@ -60,7 +62,7 @@ You can even include a whole .md file inside another one, using the 'include' st
 ```
 and even combine 'if' and 'include' statements:
 ```
-@@if (igComponentName === 'IgxTreeGrid') {
+@@if (igxName === 'IgxTreeGrid') {
     @@include('./treeGridSpecificCodeSnippet.md')
 }
 ```
