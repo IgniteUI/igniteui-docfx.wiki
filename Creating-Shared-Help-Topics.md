@@ -17,7 +17,7 @@ Here are some examples of the variables:
 | igPath        | The topics' output path for each grid | /grid | /treeGrid | /hierarchicalGrid |
 | igMainTopic   | Name of the grid overview topic | grid | tree_grid | hierarchical_grid |
 | igObjectRef   | Name of the instance used in code examples | grid | treeGrid | hierarchicalGrid |
-| igName        | The grid component's name | IgxGrid | IgxTreeGrid | IgxHierarchicalGrid |
+| igxName        | The grid component's name | IgxGrid | IgxTreeGrid | IgxHierarchicalGrid |
 | igTypeDoc     | The component specific part of the doctype links | igxgridcomponent | igxtreegridcomponent | igxhierarchicalgridcomponent |
 | igSelector    | The component's selector value for a specific grid | igx-grid | igx-tree-grid | igx-hierarchical-grid |
 
