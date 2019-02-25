@@ -26,7 +26,7 @@ Here are some examples of the variables:
 > **Note:**
 > When a new topic is created, which is specific for a particular grid only (it is not auto-generated from the templates), it **must** be:
 > - Added to the gulp watch list, so when changes are made over the file, the site would be rebuilt. (The gulp watch list is an array called **included**, placed in the **gulpfile.js**)
-> - Added to the end of the **.gitignore** file for the respective language with "!" in front of its same, so it does NOT get ignored when making changes on the file.
+> - Added to the end of the **.gitignore** file for the respective language with "!" in front of its name, so it does NOT get ignored when making changes on the file.
 
 Based on the above example, you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
 
