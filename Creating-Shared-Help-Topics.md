@@ -21,7 +21,12 @@ Here are some examples of the variables:
 | igTypeDoc     | The component specific part of the doctype links | igxgridcomponent | igxtreegridcomponent | igxhierarchicalgridcomponent |
 | igSelector    | The component's selector value for a specific grid | igx-grid | igx-tree-grid | igx-hierarchical-grid |
 
-> **Note:** Currently all topics for the three grids are generated from the templates with the exception of the main topics: **grid.md**, **tree_grid.md** and **hierachical_grid.md**.
+> **Note:** Currently all topics for the three grids are generated from the templates with the exception of the main topics: **grid.md**, **tree_grid.md** and **hierachical_grid.md** and some other topics that are specific to the respective grid (for example, the **groupby.md** is IgxGrid specific).
+
+> **Note:**
+> When a new topic is created, which is specific for a particular grid only (it is not auto-generated from the templates), it **must** be:
+> - Added to the gulp watch list, so when changes are made over the file, the site would be rebuilt. (The gulp watch list is an array called **included**, placed in the **gulpfile.js**)
+> - Added to the end of the **.gitignore** file for the respective language with "!" in front of its same, so it does NOT get ignored when making changes on the file.
 
 Based on the above example, you can 'flag' a specific paragraph or code snippet using the 'if' statement like this:
 
