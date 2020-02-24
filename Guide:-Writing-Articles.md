@@ -17,7 +17,7 @@ Here's a sample structure of what an article might look like:
 4. A section outlining the **basic usage** of the component, ideally describing how the component is used in the context of an application. This section should _not_ list every single feature of the component. It might be divided into several smaller sections.
 5. An **Examples** section, which contains demos focusing on specific features/quirks. Each example should cover one feature only with supporting explanation / code samples as needed.
 6. The examples section is followed by a brief section that showcases how theming is done via the Sass theming engine. The sample doesn't have to cover all properties of a theme, just a few to give a taste of what the user can expect.
-7. An **Advanced Samples** section that includes practical samples. This section doesn't require exhaustive documentation or code samples, albeit they should provide a live editing link to a platform, like StackBlitz. The provided samples may show the component/feature in the context of other components/features.
+7. An **Advanced Samples** section that includes practical samples. This section doesn't require exhaustive documentation or code samples, albeit they should provide a live editing link to a platform, like StackBlitz. The provided samples may show the component/feature in the context of other components/features. The section should also reference other Ignite UI for Angular components than the subject of the topic.
 8. A section with reference links to the API documentation.
 9. A section with additional resources that links to related topics, the forums and GitHub page of the product e.g. a grid topic may want to reference the tree and hierarchical grid topics as well
 
